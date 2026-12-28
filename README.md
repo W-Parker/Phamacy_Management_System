@@ -102,149 +102,149 @@ A pharmacy handles money, medicines and rules at the same time, and in most shop
 
 ## Dashboard
 
-The first page after sign-in.
+The owner's view: how the shop is doing, and what needs attention, without being in the shop.
 
-### Dashboard
+### See the whole shop at a glance
 
-Everything for today on one page: sales so far, what needs attention (expiring batches, low stock, debts, short drawers), sales through the day, how customers paid, and the last seven days.
+The owner knows how the day is going, and what is about to cost money, without standing in the shop. Expiring batches, low stock, overdue customers and short cash drawers show up before they turn into losses.
 
 <a href="screenshots/02-dashboard-attention-tiles-and-sales-today.png"><img src="screenshots/02-dashboard-attention-tiles-and-sales-today.png" alt="attention tiles and sales today" width="900"></a>
 
-### The dashboard, screen by screen
+### One page, every number the owner needs
 
-The same page scrolled from top to bottom: sales, stock, money and what is about to expire, each with its own chart or list.
+Sales, stock, money owed and expiry risk are tied together, so decisions come from facts instead of guesses.
 
-**Greeting, the three shortcuts, and what needs attention**
+**Problems are flagged before they become losses**
 
 <a href="screenshots/03-dashboard-greeting-and-needs-your-attention.png"><img src="screenshots/03-dashboard-greeting-and-needs-your-attention.png" alt="greeting and needs your attention" width="900"></a>
 
-**Today so far, sales through the day, and how customers paid**
+**The day's takings are known as they happen**
 
 <a href="screenshots/04-dashboard-today-so-far-and-sales-through-the-day.png"><img src="screenshots/04-dashboard-today-so-far-and-sales-through-the-day.png" alt="today so far and sales through the day" width="900"></a>
 
-**The last seven days, stock health, your day, and performance**
+**The last week and the state of the stock show whether the shop is on track**
 
 <a href="screenshots/05-dashboard-last-seven-days-stock-health-and-performance.png"><img src="screenshots/05-dashboard-last-seven-days-stock-health-and-performance.png" alt="last seven days stock health and performance" width="900"></a>
 
-**Sales on each day, money through the door, and credit**
+**Good days and slow days are plain to see, with credit tracked beside them**
 
 <a href="screenshots/06-dashboard-sales-on-each-day-and-money-through-the-door.png"><img src="screenshots/06-dashboard-sales-on-each-day-and-money-through-the-door.png" alt="sales on each day and money through the door" width="900"></a>
 
-**Share of sales by product category and by staff member, and what the sales cost**
+**The owner sees which products and which staff bring in the money, and how much of it is profit**
 
 <a href="screenshots/07-dashboard-share-of-sales-by-category-staff-and-profit.png"><img src="screenshots/07-dashboard-share-of-sales-by-category-staff-and-profit.png" alt="share of sales by category staff and profit" width="900"></a>
 
-**Sales by weekday, and amount sold and profit by category**
+**Busy weekdays and the most profitable categories guide what to stock and when**
 
 <a href="screenshots/08-dashboard-sales-by-weekday-and-profit-by-category.png"><img src="screenshots/08-dashboard-sales-by-weekday-and-profit-by-category.png" alt="sales by weekday and profit by category" width="900"></a>
 
-**Value of the stock on the shelf, stock levels, and money tied up in stock**
+**The money tied up in stock is known, and so is the risk inside it**
 
 <a href="screenshots/09-dashboard-value-of-stock-and-money-tied-up.png"><img src="screenshots/09-dashboard-value-of-stock-and-money-tied-up.png" alt="value of stock and money tied up" width="900"></a>
 
-**Money owed to us and by us, where the money was spent, and what is expiring soon**
+**What is owed to the shop, what the shop owes, and where the money went**
 
 <a href="screenshots/10-dashboard-money-owed-spending-and-expiring-soon.png"><img src="screenshots/10-dashboard-money-owed-spending-and-expiring-soon.png" alt="money owed spending and expiring soon" width="900"></a>
 
-**The expiring-soon list**
+**The next batches to expire are known weeks ahead, so action can be taken in time**
 
 <a href="screenshots/11-dashboard-expiring-soon-list.png"><img src="screenshots/11-dashboard-expiring-soon-list.png" alt="expiring soon list" width="900"></a>
 
-**The running-low list**
+**What is about to run out is known before a customer asks for it**
 
 <a href="screenshots/12-dashboard-running-low-list.png"><img src="screenshots/12-dashboard-running-low-list.png" alt="running low list" width="900"></a>
 
-**Amount sold and profit by month, and best sellers**
+**Profit by month and the best sellers show what is worth stocking more of**
 
 <a href="screenshots/13-dashboard-monthly-profit-and-best-sellers.png"><img src="screenshots/13-dashboard-monthly-profit-and-best-sellers.png" alt="monthly profit and best sellers" width="900"></a>
 
 ## Selling
 
-The counter, sales, debts, documents, shifts and day summary.
+Every sale, payment, return and debt recorded correctly, so the money in the drawer matches the books.
 
-### Point of sale
+### A fast counter with fewer mistakes
 
-A retail sale in progress. Search by name, brand, generic name or batch, or scan. Each line sells by box, strip or single unit with its own discount. Pay by cash, mobile money or credit.
+Customers are served quickly and every sale is recorded correctly the first time, so the stock and the money always agree.
 
 <a href="screenshots/14-selling-point-of-sale-retail.png"><img src="screenshots/14-selling-point-of-sale-retail.png" alt="point of sale retail" width="900"></a>
 
-### Point of sale, wholesale
+### Wholesale customers served properly
 
-The same counter in wholesale mode: wholesale prices, a named customer and a delivery option.
+Bulk buyers get wholesale prices, with delivery or credit when needed, without a second system or a paper book.
 
 <a href="screenshots/15-selling-point-of-sale-wholesale.png"><img src="screenshots/15-selling-point-of-sale-wholesale.png" alt="point of sale wholesale" width="900"></a>
 
-### Sales
+### A complete and honest record of every sale
 
-Every sale in the chosen period, with totals, how it was paid, retail against wholesale by day, and what each seller sold.
+The owner can always say how much was sold, how it was paid and who sold it, for any day or period.
 
 <a href="screenshots/16-selling-sales-totals-and-how-it-was-paid.png"><img src="screenshots/16-selling-sales-totals-and-how-it-was-paid.png" alt="sales totals and how it was paid" width="900"></a><br>
 <a href="screenshots/17-selling-sales-retail-vs-wholesale-and-by-staff.png"><img src="screenshots/17-selling-sales-retail-vs-wholesale-and-by-staff.png" alt="sales retail vs wholesale and by staff" width="900"></a><br>
 <a href="screenshots/18-selling-sales-list-of-all-sales.png"><img src="screenshots/18-selling-sales-list-of-all-sales.png" alt="sales list of all sales" width="900"></a>
 
-### Who owes
+### Credit that is followed up, not forgotten
 
-Customers with an unpaid balance, how long it has been owing, and buttons to remind them or receive a payment.
+Debts turn back into money instead of losses, because the shop always knows who owes, how much and for how long.
 
 <a href="screenshots/19-selling-customers-who-owe.png"><img src="screenshots/19-selling-customers-who-owe.png" alt="customers who owe" width="900"></a>
 
-### Credit notes
+### Returns that cannot be abused
 
-Returns recorded as credit notes: what came back, why, whether it went back on the shelf and how the customer was repaid.
+Every return is tied to a receipt, a reason and a person, so refunds stay honest and the stock stays correct.
 
 <a href="screenshots/20-selling-credit-notes-returns.png"><img src="screenshots/20-selling-credit-notes-returns.png" alt="credit notes returns" width="900"></a>
 
-### Debts cleared
+### Old debts are not mixed up with today's sales
 
-Money received against old debts, kept apart from the day's sales: who paid, how, and what is still owing.
+Money received for old credit is kept apart from the day's sales, so the daily figures stay true.
 
 <a href="screenshots/21-selling-old-debts-cleared.png"><img src="screenshots/21-selling-old-debts-cleared.png" alt="old debts cleared" width="900"></a>
 
-### Documents
+### Proper paperwork without the paper chase
 
-Invoices, proforma invoices and goods received notes in one place.
+Invoices, quotations and delivery notes are numbered and traceable, so nothing is lost and customers see a professional shop.
 
 <a href="screenshots/22-selling-documents.png"><img src="screenshots/22-selling-documents.png" alt="documents" width="900"></a>
 
-### Invoices
+### Credit customers get a proper invoice
 
-Invoices with their status. An open invoice can be served at the counter and becomes a sale.
+An invoice becomes a sale in one step when the customer comes to collect, with no retyping and no mistakes.
 
 <a href="screenshots/23-selling-invoices.png"><img src="screenshots/23-selling-invoices.png" alt="invoices" width="900"></a>
 
-### Proforma invoices
+### Prices agreed before the sale
 
-Quotations with a valid-until date and their status.
+A customer can be quoted in advance, with a date until which the price holds, so nobody is surprised at the counter.
 
 <a href="screenshots/24-selling-proforma-invoices.png"><img src="screenshots/24-selling-proforma-invoices.png" alt="proforma invoices" width="900"></a>
 
-### Goods received notes
+### Proof of what was delivered
 
-A note for each delivery received, with the invoice, who received it and a place for the signed copy.
+Every delivery is recorded and signed for, so a dispute with a supplier can be settled with evidence.
 
 <a href="screenshots/25-selling-goods-received-notes.png"><img src="screenshots/25-selling-goods-received-notes.png" alt="goods received notes" width="900"></a>
 
-### Shifts
+### Cash that can be accounted for
 
-Each seller opens a shift with the cash in the drawer and closes it with a count. The system shows what was expected, what was counted and the difference.
+Each seller counts the drawer at the start and the end of a shift, so a shortage is seen the same day and traced to a shift, not discovered weeks later.
 
 <a href="screenshots/26-selling-shifts-and-cash-drawer.png"><img src="screenshots/26-selling-shifts-and-cash-drawer.png" alt="shifts and cash drawer" width="900"></a>
 
-### Mobile money
+### Customers can pay the way they already do
 
-Payment requests sent from the counter to the customer's phone, with the result of each.
+Mobile money is recorded beside cash and credit, so every kind of payment is accounted for.
 
 <a href="screenshots/27-selling-mobile-money-requests.png"><img src="screenshots/27-selling-mobile-money-requests.png" alt="mobile money requests" width="900"></a>
 
-### Messages sent
+### Customers hear from the shop
 
-Receipts, invoices and payment reminders sent to customers by WhatsApp or email, with the result of each.
+Receipts, invoices and payment reminders can be sent to customers by WhatsApp or email, and the shop can see what was sent and whether it arrived.
 
 <a href="screenshots/28-selling-messages-sent.png"><img src="screenshots/28-selling-messages-sent.png" alt="messages sent" width="900"></a>
 
-### Day summary
+### The end of the day in minutes
 
-End-of-day figures for the whole shop and for each seller: total sold, how the money was paid, expenses, cash to hand over and the cash drawer.
+The owner gets the whole day in one place: what was sold, how it was paid, and what each seller must hand over, so closing the day is quick and fair.
 
 <a href="screenshots/29-selling-day-summary-whole-shop.png"><img src="screenshots/29-selling-day-summary-whole-shop.png" alt="day summary whole shop" width="900"></a><br>
 <a href="screenshots/30-selling-day-summary-sellers-side-by-side.png"><img src="screenshots/30-selling-day-summary-sellers-side-by-side.png" alt="day summary sellers side by side" width="900"></a><br>
@@ -253,228 +253,228 @@ End-of-day figures for the whole shop and for each seller: total sold, how the m
 
 ## Products and stock
 
-Products, prices, batches and expiry, orders, purchases, fridge log and the controlled-drugs register.
+Stock is a pharmacy's biggest investment. These pages protect it from expiry, shortage and loss.
 
-### All products
+### A product list the whole shop can trust
 
-The product list with prices, packaging and stock, and who last changed each one. Filter by type or category, and search by name.
+Every product has its price, packaging and stock in one place, so the counter and the stock room work from the same facts.
 
 <a href="screenshots/33-stock-all-products.png"><img src="screenshots/33-stock-all-products.png" alt="all products" width="900"></a>
 
-### Add a product
+### New products added correctly, once
 
-One form for a new product: names, units and prices, reorder level, shelf location and its first batch with the expiry date.
+A product is registered together with its units, prices and first batch, so it can be sold properly from the first day.
 
 <a href="screenshots/34-stock-add-a-product-form.png"><img src="screenshots/34-stock-add-a-product-form.png" alt="add a product form" width="900"></a>
 
-### Product prices
+### The right price every time
 
-The retail and wholesale price of each unit of every product in stock, with its batches. Search by name or scan a barcode.
+Attendants quote the correct retail or wholesale price for each unit, which protects margins and ends arguments at the counter.
 
 <a href="screenshots/35-stock-product-prices.png"><img src="screenshots/35-stock-product-prices.png" alt="product prices" width="900"></a>
 
-### Stock levels
+### Never be surprised by stock
 
-Stock at a glance: products in stock, out of stock and running low, shelf health, products per category, and batches expiring month by month.
+Products that are out, running low or about to expire are known at a glance, so the shop reorders in time and customers do not walk away empty-handed.
 
 <a href="screenshots/36-stock-levels-shelf-health-and-categories.png"><img src="screenshots/36-stock-levels-shelf-health-and-categories.png" alt="levels shelf health and categories" width="900"></a><br>
 <a href="screenshots/37-stock-levels-batches-expiring-month-by-month.png"><img src="screenshots/37-stock-levels-batches-expiring-month-by-month.png" alt="levels batches expiring month by month" width="900"></a><br>
 <a href="screenshots/38-stock-levels-every-product-list.png"><img src="screenshots/38-stock-levels-every-product-list.png" alt="levels every product list" width="900"></a>
 
-### Stock levels by category
+### Stock understood by category
 
-The same stock list grouped by category.
+Seeing stock by category shows where the money is tied up and where the shelves are thin.
 
 <a href="screenshots/39-stock-levels-by-category-shelf-health.png"><img src="screenshots/39-stock-levels-by-category-shelf-health.png" alt="levels by category shelf health" width="900"></a><br>
 <a href="screenshots/40-stock-levels-by-category-batches-expiring.png"><img src="screenshots/40-stock-levels-by-category-batches-expiring.png" alt="levels by category batches expiring" width="900"></a><br>
 <a href="screenshots/41-stock-levels-by-category-grouped-list.png"><img src="screenshots/41-stock-levels-by-category-grouped-list.png" alt="levels by category grouped list" width="900"></a>
 
-### Batches and expiry
+### Expiry dates under control
 
-Every batch with its expiry date, quantity, cost, value and state, and a menu of actions for each.
+Every batch is tracked, so the oldest stock is sold first and expired medicine is found and removed instead of staying on the shelf.
 
 <a href="screenshots/42-stock-batches-and-expiry.png"><img src="screenshots/42-stock-batches-and-expiry.png" alt="batches and expiry" width="900"></a>
 
-### Expiring soon
+### Act before medicine expires
 
-The batches that expire within the warning period, soonest first.
+The batches closest to their expiry date are listed soonest first, which leaves time to sell them before the money is lost.
 
 <a href="screenshots/43-stock-expiring-soon.png"><img src="screenshots/43-stock-expiring-soon.png" alt="expiring soon" width="900"></a>
 
-### Low stock
+### Reorder before the shelf is empty
 
-Products at or below their reorder level, with the quantity left and where they sit on the shelf.
+Products at their reorder level are listed with how much is short, so orders are placed before sales are lost.
 
 <a href="screenshots/44-stock-low-stock.png"><img src="screenshots/44-stock-low-stock.png" alt="low stock" width="900"></a>
 
-### Stock valuation
+### Know what the stock is worth
 
-What the stock on hand is worth at cost and at retail, and the profit it would bring.
+The shop's biggest asset is measured, not guessed: its value at cost, its value at selling price, and the profit it should bring.
 
 <a href="screenshots/45-stock-valuation.png"><img src="screenshots/45-stock-valuation.png" alt="valuation" width="900"></a>
 
-### Stock movements
+### Every missing tablet can be traced
 
-Every change to stock (sold, received, written off, counted) with the amount, the new level and who did it.
+Each change to the stock is recorded with who made it and when, so differences are explained instead of argued over.
 
 <a href="screenshots/46-stock-movements.png"><img src="screenshots/46-stock-movements.png" alt="movements" width="900"></a>
 
-### Orders
+### Ordering from suppliers made orderly
 
-Orders to suppliers, waiting or received. Receive against an order, print it or share it.
+Orders are recorded and received against what was asked for, so what was ordered can be checked against what arrived.
 
 <a href="screenshots/47-stock-orders-to-suppliers.png"><img src="screenshots/47-stock-orders-to-suppliers.png" alt="orders to suppliers" width="900"></a>
 
-### New order
+### Orders prepared quickly
 
-Start an order by typing or scanning a product, choose the supplier and save.
+Orders are built from the shop's own product list, so they are quick to make and easy to check later.
 
 <a href="screenshots/48-stock-new-order.png"><img src="screenshots/48-stock-new-order.png" alt="new order" width="900"></a>
 
-### New direct purchase
+### Every purchase on record
 
-Enter a purchase in lines (product, quantity, unit, cost, batch and expiry) plus transport and other costs. The system works out the total.
+Stock bought without an order is recorded with its supplier, its invoice and what is still owed, so no purchase goes unrecorded.
 
 <a href="screenshots/49-stock-direct-purchases-list.png"><img src="screenshots/49-stock-direct-purchases-list.png" alt="direct purchases list" width="900"></a>
 
-### Fridge log
+### Medicines that must stay cold are protected
 
-Temperature readings for each fridge, flagged when out of range, with a warning when a reading is overdue.
+Temperatures are logged and out-of-range readings are flagged, which protects the stock and gives proof of care if an inspector asks.
 
 <a href="screenshots/50-stock-fridge-temperature-log.png"><img src="screenshots/50-stock-fridge-temperature-log.png" alt="fridge temperature log" width="900"></a>
 
-### Controlled drugs register
+### Ready for the inspector
 
-Every controlled drug received and dispensed, with who handled it and who approved it. Buyer details are hidden in this picture.
+Every controlled drug in and out is recorded with who handled it and who approved it, and mistakes are corrected on the record, never erased.
 
 <a href="screenshots/51-stock-controlled-drugs-register.png"><img src="screenshots/51-stock-controlled-drugs-register.png" alt="controlled drugs register" width="900"></a>
 
 ## People
 
-Customers, suppliers and staff.
+Customers, suppliers and staff: who owes, who is owed, and who did what.
 
-### Customers
+### Know the customers and what they owe
 
-Customer accounts with what each owes and their credit limit, and buttons for a statement, edit and remove. Contact details are hidden in this picture.
+Each customer has an account with a credit limit and a statement, so credit is given with confidence and followed up.
 
 <a href="screenshots/52-people-customers.png"><img src="screenshots/52-people-customers.png" alt="customers" width="900"></a>
 
-### Suppliers
+### Know what the shop owes
 
-The supplier list with what the shop owes each one, and a button to record a payment. Contact details are hidden in this picture.
+Supplier balances are kept up to date, so payments can be planned and no supplier is forgotten.
 
 <a href="screenshots/53-people-suppliers.png"><img src="screenshots/53-people-suppliers.png" alt="suppliers" width="900"></a>
 
-### What we owe suppliers
+### Supplier debts by age
 
-Supplier balances by age: current, 31 to 60, 61 to 90 and over 90 days.
+Old debts stand out, so the shop can pay on time and keep good terms with its suppliers.
 
 <a href="screenshots/54-people-what-we-owe-suppliers.png"><img src="screenshots/54-people-what-we-owe-suppliers.png" alt="what we owe suppliers" width="900"></a>
 
-### Staff
+### The right people do the right things
 
-Staff accounts with their role and sign-in status, and controls to lock an account or reset a password or PIN.
+Each person has their own account and role, so every action carries a name and sensitive tasks stay with the right people.
 
 <a href="screenshots/55-people-staff-accounts.png"><img src="screenshots/55-people-staff-accounts.png" alt="staff accounts" width="900"></a>
 
 ## Money and reports
 
-Expenses and reports. Each report has a chart, a table, print and Excel export.
+The numbers that show whether the shop is really making money.
 
-### Expenses
+### The real profit, not just the sales
 
-Money spent by the shop, by category and how it was paid, with totals.
+Expenses are recorded beside sales, so the shop knows what it actually makes after rent, salaries and other costs.
 
 <a href="screenshots/56-money-expenses.png"><img src="screenshots/56-money-expenses.png" alt="expenses" width="900"></a>
 
-### Daily cash-up
+### Close the day with confidence
 
-The day's cash-up: money through the door, money taken at the counter, expenses, and money in and out.
+The day's cash is reconciled with what was sold and spent, so the owner knows the money in hand is the money that should be there.
 
 <a href="screenshots/57-money-report-daily-cash-up.png"><img src="screenshots/57-money-report-daily-cash-up.png" alt="report daily cash up" width="900"></a>
 
-### Sales by day
+### See what is working
 
-Sales, revenue and profit by day, as a chart and a table. Every report exports to Excel.
+Sales and profit, day by day, show the good days and the slow ones, so the owner can plan instead of guess.
 
 <a href="screenshots/58-money-report-sales-by-day-chart.png"><img src="screenshots/58-money-report-sales-by-day-chart.png" alt="report sales by day chart" width="900"></a>
 
-### Sales and profit by day, table
+### The numbers behind the chart
 
-Each day's sales, revenue, cost, profit and margin.
+The figures can be exported to Excel for the accountant, the bank or the tax office.
 
 <a href="screenshots/59-money-report-sales-and-profit-by-day-table.png"><img src="screenshots/59-money-report-sales-and-profit-by-day-table.png" alt="report sales and profit by day table" width="900"></a>
 
-### Sales by category
+### Know which categories earn the most
 
-The share of sales by product category, and the biggest categories by amount and profit.
+The shop learns where its sales and its profit really come from, and where to put its money.
 
 <a href="screenshots/60-money-report-sales-by-category-share.png"><img src="screenshots/60-money-report-sales-by-category-share.png" alt="report sales by category share" width="900"></a><br>
 <a href="screenshots/61-money-report-sales-by-category-table.png"><img src="screenshots/61-money-report-sales-by-category-table.png" alt="report sales by category table" width="900"></a>
 
-### Profit
+### Profit, not just turnover
 
-Where the money from sales went (cost of goods and profit) and the profit made on each customer.
+The owner sees how much of each sale is cost and how much is profit, and which customers are worth the most.
 
 <a href="screenshots/62-money-report-profit-where-the-money-went.png"><img src="screenshots/62-money-report-profit-where-the-money-went.png" alt="report profit where the money went" width="900"></a><br>
 <a href="screenshots/63-money-report-profit-by-customer.png"><img src="screenshots/63-money-report-profit-by-customer.png" alt="report profit by customer" width="900"></a>
 
-### Best sellers and dead stock
+### Stock what sells, stop buying what does not
 
-The best sellers by amount, and the products that are not selling, with the days of cover left.
+Best sellers and items that sit unsold, with the days of cover left, stop money from being tied up in slow stock.
 
 <a href="screenshots/64-money-report-best-sellers.png"><img src="screenshots/64-money-report-best-sellers.png" alt="report best sellers" width="900"></a><br>
 <a href="screenshots/65-money-report-stock-days-of-cover.png"><img src="screenshots/65-money-report-stock-days-of-cover.png" alt="report stock days of cover" width="900"></a>
 
-### Expiry by month
+### Expiry risk in shillings
 
-The money in stock that will expire, month by month, and the batches that have already expired.
+The value of the stock that will expire in each coming month is known in advance, so action can start early.
 
 <a href="screenshots/66-money-report-expiry-by-month-chart.png"><img src="screenshots/66-money-report-expiry-by-month-chart.png" alt="report expiry by month chart" width="900"></a><br>
 <a href="screenshots/67-money-report-expiry-by-month-batches.png"><img src="screenshots/67-money-report-expiry-by-month-batches.png" alt="report expiry by month batches" width="900"></a>
 
 ## Admin and alerts
 
-Approvals, settings, licences, the activity log and notifications.
+Control, accountability and early warning.
 
-### Manager overrides
+### Risky actions need a manager
 
-Every time a manager's approval was needed for a risky action, with the rule, who asked and who approved.
+Large discounts, near-expiry sales and cash refunds need a manager's approval and leave a record, which keeps the shop honest and the owner informed.
 
 <a href="screenshots/68-admin-manager-overrides.png"><img src="screenshots/68-admin-manager-overrides.png" alt="manager overrides" width="900"></a>
 
-### Shop settings
+### The system follows the shop's own rules
 
-The shop profile, document number letters, receipt paper and footer, and warnings and approvals. Shop name, logo and contact details are hidden in this picture.
+Receipts, document numbers, warnings and approval limits are set to suit the shop, not the other way round.
 
 <a href="screenshots/69-admin-settings-shop-profile.png"><img src="screenshots/69-admin-settings-shop-profile.png" alt="settings shop profile" width="900"></a><br>
 <a href="screenshots/70-admin-settings-documents-and-warnings.png"><img src="screenshots/70-admin-settings-documents-and-warnings.png" alt="settings documents and warnings" width="900"></a><br>
 <a href="screenshots/71-admin-settings-approvals-and-things-to-watch.png"><img src="screenshots/71-admin-settings-approvals-and-things-to-watch.png" alt="settings approvals and things to watch" width="900"></a>
 
-### Customisation
+### Sells the way the shop really sells
 
-The units the shop defines for itself (box, strip, tablet and so on), where each is used, and the product categories.
+The shop defines its own units (box, strip, tablet), so every product is received and sold the way it is actually handled.
 
 <a href="screenshots/72-admin-settings-units.png"><img src="screenshots/72-admin-settings-units.png" alt="settings units" width="900"></a><br>
 <a href="screenshots/73-admin-settings-units-and-categories.png"><img src="screenshots/73-admin-settings-units-and-categories.png" alt="settings units and categories" width="900"></a><br>
 <a href="screenshots/74-admin-settings-product-categories.png"><img src="screenshots/74-admin-settings-product-categories.png" alt="settings product categories" width="900"></a>
 
-### Licences
+### Never miss a renewal
 
-Licence and certificate tracker with expiry countdowns, renewal and attached files. Reference numbers are hidden in this picture.
+Licences and certificates are tracked with countdowns to expiry, so the shop is not caught trading on an expired licence.
 
 <a href="screenshots/75-admin-settings-licences.png"><img src="screenshots/75-admin-settings-licences.png" alt="settings licences" width="900"></a>
 
-### Activity log
+### A full trail of who did what
 
-Who did what and when: sign-ins, sales, shift closing and more.
+Sign-ins and important actions are logged with the time and the person, which protects honest staff and discourages misuse.
 
 <a href="screenshots/76-admin-activity-log.png"><img src="screenshots/76-admin-activity-log.png" alt="activity log" width="900"></a><br>
 <a href="screenshots/77-admin-activity-log-more-entries.png"><img src="screenshots/77-admin-activity-log-more-entries.png" alt="activity log more entries" width="900"></a>
 
-### Notifications
+### Nothing important is missed
 
-Everything that needs attention in one list: batches about to expire, products low in stock, anything worth a question, and new versions.
+Expiring batches, low stock and anything worth a question are gathered in one list, so the owner does not have to go looking for problems.
 
 <a href="screenshots/78-admin-notifications.png"><img src="screenshots/78-admin-notifications.png" alt="notifications" width="900"></a>
 
