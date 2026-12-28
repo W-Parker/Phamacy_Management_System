@@ -3,12 +3,52 @@
 **One system for the counter, the stock room and the owner's office.**
 Sell faster, never lose track of stock or expiry dates, and see how the shop is really doing, from any screen in the shop.
 
-> This page shows the product with **demo data**. The source code is private.
-> Want to see it running? See [Get in touch](#get-in-touch).
+> The pictures on this page show the system with **demo data**. The source code is private.
+> The system is not downloaded from this page: see [How to get it](#how-to-get-it).
 
 <img src="screenshots/hero.png" alt="The dashboard: today's sales, what needs attention, and sales through the day">
 
 *Desktop screens of the working system. Click any picture for the full-size screen.*
+
+---
+
+## The problem
+
+A pharmacy handles money, medicines and rules at the same time, and in most shops it is still kept on paper, in memory or in scattered spreadsheets. That is where the losses come from:
+
+- **Medicines expire on the shelf.** Nobody notices until the batch is worth nothing.
+- **Stock runs out at the wrong time.** The customer who is turned away goes to the next shop.
+- **Counts never match.** The book says one thing, the shelf says another, and nobody can say where the difference went.
+- **Cash goes missing.** The drawer is short at closing time, with no way to tell when or who.
+- **Credit is forgotten.** Customers owe, the owner cannot say who or how much, and old debts quietly become losses.
+- **Margins shrink unseen.** Supplier costs change, selling prices do not, and nobody notices.
+- **The owner is blind when away.** The only way to know how the day went is to be there.
+- **Rules are easy to let slip.** Controlled-drug records, fridge temperatures and licence renewals are forgotten until an inspector asks.
+- **Nobody can be held to account.** A discount, a refund or a changed price, with no name on it.
+
+## What the system does about it
+
+| The problem | What the system does |
+|---|---|
+| Expired stock | Every batch has an expiry date. The oldest expiry is sold first, warnings start before the date (you choose how many days), selling a batch close to expiry needs a manager's approval, and expired stock is listed so it can be written off. |
+| Stock-outs | Each product has a reorder level. Products that are low are listed, and a suggested order is prepared for you. |
+| Counts that do not match | Every sale, delivery, return, write-off and recount moves the stock, and each movement is recorded with who did it and the new level. |
+| Missing cash | Every seller works in a shift: the cash in the drawer at the start, a count at the end, and the difference shown. |
+| Forgotten credit | Customer accounts with credit limits, who owes and for how long, reminders by WhatsApp or email, and payments received. |
+| Shrinking margins | Cost and selling price are kept for every batch, price changes are recorded, and profit is shown by day, by category and by customer. |
+| Owner not there | The dashboard shows today's sales and what needs attention, and every report can be exported to Excel. |
+| Keeping the rules | A controlled-drugs register, a fridge temperature log, and a tracker that warns before a licence or certificate expires. |
+| No accountability | Roles decide who sees and does what, risky actions need a manager's approval, and an activity log records who did what and when. |
+| Lost data, no internet | It runs on the shop's own computer, so selling does not depend on the internet, and backups are made every six hours. |
+
+## Why it matters
+
+- **For the owner:** money stops leaking quietly through expiry, short drawers and forgotten credit, and the whole shop can be seen without being in it.
+- **For the person at the counter:** a fast screen that finds a product by name, brand, generic name or barcode, sells it by the box, strip or tablet, and prints the receipt.
+- **For the stock room:** every delivery, count and return recorded against its batch, so the shelf and the records agree.
+- **For the customer:** the medicine they need is on the shelf, and the oldest stock is sold first.
+- **For inspection day:** the registers, licences and records are already in order.
+- **Built for pharmacies in Uganda:** prices in shillings, mobile money through MTN and Airtel, and a tracker for the NDA licence.
 
 ---
 
@@ -440,14 +480,16 @@ Everything that needs attention in one list: batches about to expire, products l
 
 ---
 
+## How to get it
+
+The system is not downloaded from this page, and its source code is not shared.
+To have it set up in your pharmacy, ask the owner, **Wyclif Parker**.
+
+Message [@W-Parker](https://github.com/W-Parker) on GitHub.
+
 ## Built with
 
 React and TypeScript on the screen, a NestJS service behind it, and a PostgreSQL database. Backed by hundreds of automated tests.
-
-## Get in touch
-
-Want a live demo, a price, or a system set up for your pharmacy?
-Message [@W-Parker](https://github.com/W-Parker) on GitHub.
 
 ## Licence
 
